@@ -14,6 +14,16 @@ python3 -m unittest discover -s examples/evaluation-lab -p 'test_*.py' -v
 
 O gerador atualiza os dois READMEs e os SVGs. Arquivos de documentação e código da demonstração são editados diretamente. O gerador não modifica repositórios externos nem a conta do GitHub.
 
+## Calendário de atividade de 2026
+
+O calendário no README é um registro de 31 de dezembro de 2026. Ele combina o calendário de contribuições do GitHub com a visualização diária de tokens do perfil do Codex. O gráfico oficial do GitHub continua independente.
+
+O arquivo [activity-2026.json](../data/activity-2026.json) contém apenas níveis diários. Cada linha de uma fonte representa um mês de janeiro a dezembro. Cada caractere representa um dia do mês, em ordem. O nível `0` indica ausência de atividade registrada e os níveis `1` a `4` seguem a intensidade da cor na fonte correspondente. O símbolo `-` marca os dias de 1 a 3 de janeiro, fora da captura do Codex.
+
+O [gerador do calendário](../scripts/activity.py) usa as datas exibidas em cada fonte. A divisão verde e azul indica uso das duas ferramentas no mesmo dia. A soma de dias distintos é 107 + 116 − 6 = 217. Os números de tokens e as sequências no texto vieram do resumo do Codex. A cor de uma célula indica apenas uma faixa de uso.
+
+Para atualizar o registro, use dados agregados das duas fontes, confira o período e os números dos textos nos dois idiomas e rode os comandos de geração e validação acima. Mantenha capturas, nomes de repositórios privados e históricos de conversa fora do perfil público.
+
 ## Adicionar contatos
 
 O campo `contact` aceita uma lista de objetos com `label` e `url`. Adicione apenas destinos atuais e verificados. O campo vazio omite a seção, evitando links fictícios.
@@ -28,10 +38,10 @@ Projetos profissionais privados podem ser descritos em nível geral, respeitando
 
 O workflow verifica se os arquivos gerados estão atualizados, valida referências locais e SVGs e executa os testes e a demonstração. Ele é acionado por push, pull request ou manualmente. Não escreve na conta nem produz commits artificiais. A política de Dependabot acompanha a dependência do GitHub Actions mensalmente.
 
-O checkout foi fixado ao commit oficial da versão v4.2.2, consultado em 26/09/2026. Confirme os resultados da primeira execução remota após publicar; os comandos foram executados localmente, mas o workflow ainda não foi executado na tua conta.
+Confira o resultado da publicação em [Verify profile](https://github.com/RuhamPires/ruhampires/actions/workflows/verify.yml).
 
 ## Conferir a apresentação
 
-O pacote inclui uma prévia HTML local. Ela aproxima o estilo do README e permite alternar idioma e tema. A renderização final deve ser conferida no GitHub, especialmente imagens em telas estreitas. O GitHub controla os estilos da página ao redor do README.
+Confira o perfil no GitHub em inglês e português, nos temas claro e escuro. Em telas de até 600 pixels, o calendário usa duas linhas de seis meses para manter os dias legíveis.
 
 [Voltar ao perfil](../README.pt-BR.md)

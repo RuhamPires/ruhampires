@@ -10,40 +10,49 @@
 
 **Engenheiro de Visão Computacional e IA Multimodal**
 
-Reconhecimento visual · Busca por similaridade · IA aplicada à operação
+[ruhampires.com](https://ruhampires.com) · [LinkedIn](https://www.linkedin.com/in/ruhampires) &nbsp; / &nbsp; [English](README.md) · Português
 
-[English](README.md) · Português
+Trabalho com **Dados e IA na Edenred**. Uso visão computacional pra ler a quilometragem de um veículo, conferir uma peça ou encontrar um item no catálogo. Também cuido da integração com os aplicativos, investigo falhas em produção e acompanho o custo de cada operação.
 
-<p><a href="#destaques">Destaques</a> &nbsp; / &nbsp; <a href="#portfólio">Portfólio</a> &nbsp; / &nbsp; <a href="#engenharia">Engenharia</a> &nbsp; / &nbsp; <a href="#tecnologias">Tecnologias</a> &nbsp; / &nbsp; <a href="#contato">Contato</a></p>
+Na TK Elevator, desenvolvi o **[SnapSupply](docs/projects/snapsupply.md)** do primeiro protótipo até a implantação. Hoje também desenvolvo o **[LensPart](docs/projects/lenspart.md)**, meu produto de busca de peças industriais por foto.
 
-Atuo em **Data & AI na Edenred**, com responsabilidades de liderança técnica em IA aplicada, e sou **proprietário da LensPart**. Minha especialidade conecta imagens, representações visuais e aplicações que apoiam decisões operacionais.
+<p><a href="#github--codex">Atividade</a> &nbsp; / &nbsp; <a href="#snapsupply-em-operação">SnapSupply</a> &nbsp; / &nbsp; <a href="#portfólio">Portfólio</a> &nbsp; / &nbsp; <a href="#engenharia">Engenharia</a> &nbsp; / &nbsp; <a href="#tecnologias">Tecnologias</a> &nbsp; / &nbsp; <a href="#contato">Contato</a></p>
 
-Na **TK Elevator**, desenvolvi o **SnapSupply da concepção à implantação**. Minha experiência anterior em manutenção industrial, produção e automação me ajuda a conectar a engenharia de IA às condições reais de uso.
+## GitHub + Codex
 
-## Destaques
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-pt-BR-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity-pt-BR-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-pt-BR-dark.svg">
+  <img src="assets/activity-pt-BR-light.svg" alt="2026 · 217 dias ativos. Contribuições no GitHub em 107 dias, uso do Codex em 116 dias, com 6 dias em comum." width="1040">
+</picture>
+
+<details>
+<summary>Como contei os dias de atividade</summary>
+
+Contei cada data uma vez, mesmo quando usei as duas ferramentas. Verde indica contribuições no GitHub e azul indica uso de tokens no Codex. Cada cor segue a escala da própria ferramenta. O GitHub cobre 2026 inteiro e o calendário do Codex começa em 4 de janeiro. Registrei os dados em 31 de dezembro de 2026.
+
+Na data do levantamento, o perfil do Codex registrava **39,6 bilhões de tokens** no total, pico de **2,4 bilhões**, tarefa mais longa de **14 h 16 min** e sequência máxima de **75 dias**. Em 31 de dezembro, a sequência em andamento era de **19 dias**.
+
+</details>
+
+## SnapSupply em operação
 
 | Escala do catálogo | Alcance operacional | Experiência multilíngue |
 | --- | --- | --- |
 | **228.844 SKUs SAP** | **12 unidades · 3 continentes** | **5 idiomas** |
 
-Escopo do SnapSupply registrado anteriormente no perfil público. [Contexto, contribuição e limites da evidência →](docs/projects/snapsupply.md)
-
-| Trabalho em destaque | O que examinar |
-| --- | --- |
-| [SnapSupply](docs/projects/snapsupply.md) | Da imagem de campo à busca no catálogo; desenvolvimento de ponta a ponta e implantação industrial. |
-| [LensPart](docs/projects/lenspart.md) | Produto próprio de busca visual, qualidade de catálogo e implantação com controle dos dados. |
-| [Evaluation lab](examples/evaluation-lab/README.md) | Avaliador Python executável: qualidade, cobertura e revisão humana, com testes e dados sintéticos. |
+[Como o SnapSupply encontra peças industriais a partir de uma foto →](docs/projects/snapsupply.md)
 
 ## Portfólio
-
 
 ### Edenred · Dados e IA
 
 | Projeto | Aplicação |
 | --- | --- |
+| **Smart Odometer** | Levei a leitura de quilometragem por foto para produção no Azure Databricks. Trabalhei na integração da API, no monitoramento e na passagem para a sustentação. Pelo painel, a equipe consegue investigar por que o sistema pediu uma nova foto. |
 | **Parts Number** | Extração e padronização de códigos de peças automotivas com apoio de IA. |
 | **Parts Recognition** | Validação visual de peças automotivas a partir das fotografias enviadas. |
-| **Smart Odometer** | Visão computacional para extrair a quilometragem de fotos do painel. |
 
 ### TK Elevator · Aplicações industriais
 
@@ -61,9 +70,15 @@ Escopo do SnapSupply registrado anteriormente no perfil público. [Contexto, con
 | **[Lens Indústria · Industrial Safety](https://lens-industria.ruhampires.chatgpt.site)** | Demonstração de fábrica 3D interativa que explora visão computacional e identificação de EPIs para segurança industrial. |
 | **[Lens JiuJitsu · Sports Video Analysis](https://lens-jiujitsu.ruhampires.chatgpt.site)** | Tatame 3D interativo e análise de vídeos de Jiu-Jitsu com posições, linha do tempo e apoio à revisão de pontuação. |
 
+### Ferramentas de desenvolvimento
+
+| Projeto | Aplicação |
+| --- | --- |
+| **Codex + VS Code Remote Tunnels** | Criei uma extensão do VS Code pra rodar tarefas em paralelo no PowerShell de outro computador e receber os resultados no chat. Também organizei rotinas de Databricks e Azure DevOps em skills reutilizáveis. |
+
 ## Engenharia
 
-Materiais independentes para inspecionar a abordagem técnica. A demo usa dados sintéticos; as notas são referências de engenharia.
+Uso estes exemplos pra avaliar quando um modelo pode responder sozinho e quando vale pedir a revisão de uma pessoa.
 
 [Guia de revisão técnica de visão computacional →](docs/computer-vision-review.md)
 
@@ -102,19 +117,19 @@ Uma estrutura prática para critérios de aceite, promoção entre ambientes, in
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-pt-BR-5-dark.svg"><img src="assets/badge-pt-BR-5-light.svg" height="36" alt="PowerShell"></picture>
 </p>
 
-HTML5 e CSS3 complementam o desenvolvimento das interfaces. Bash e PowerShell aparecem em scripts de automação e implantação.
+Uso Python e SQL no Azure Databricks, acompanho as publicações pelo Azure DevOps e crio interfaces com React e TypeScript.
 
 <details>
 <summary>Expandir frameworks, dados e infraestrutura</summary>
 
 | Área | Tecnologias |
 | --- | --- |
-| IA e visão computacional | PyTorch · OpenCLIP · DINOv2 · Multimodal models |
+| IA e visão computacional | PyTorch · OpenCLIP · DINOv2 · Modelos multimodais |
 | APIs e backend | FastAPI · Flask |
 | Interfaces | React · HTML5 · CSS3 · Tailwind CSS · PWA |
 | Dados e busca | FAISS · Azure AI Search · PostgreSQL · SQLite · Cosmos DB |
-| Cloud e plataforma | Azure OpenAI · Azure Blob Storage · Databricks |
-| Entrega e versionamento | Docker · Git · GitHub Actions · Azure DevOps |
+| Cloud e plataforma | Azure Databricks · Azure OpenAI · Azure Blob Storage |
+| Entrega e versionamento | Azure DevOps · Git · GitHub Actions · Docker |
 
 </details>
 
@@ -124,10 +139,10 @@ Comecei desenvolvendo para a web antes de me especializar em IA. Minha trajetór
 
 ## Contato
 
-Para conversar sobre visão computacional, busca visual e engenharia de IA aplicada:
+Gosto de trocar experiências sobre visão computacional, busca de peças e os desafios de colocar IA em produção.
 
-[LinkedIn](https://linkedin.com/in/ruhampires)
+[ruhampires.com](https://ruhampires.com) · [LinkedIn](https://www.linkedin.com/in/ruhampires)
 
 ---
 
-<sub>Visão computacional · Evidências claras · Entrega técnica</sub>
+<sub>Ruham Pires · Guaíba, RS · Brasil</sub>

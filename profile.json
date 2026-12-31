@@ -3,11 +3,23 @@
   "github_username": "RuhamPires",
   "contact": [
     {
+      "label": "ruhampires.com",
+      "url": "https://ruhampires.com"
+    },
+    {
       "label": "LinkedIn",
-      "url": "https://linkedin.com/in/ruhampires"
+      "url": "https://www.linkedin.com/in/ruhampires"
     }
   ],
   "selected_projects": [
+    {
+      "name": "Smart Odometer",
+      "group": "edenred",
+      "summary": {
+        "en": "I brought the mileage reader into production on Azure Databricks. I worked on API integration, monitoring and the handover to support. The dashboard lets the team investigate why a new photo was requested.",
+        "pt-BR": "Levei a leitura de quilometragem por foto para produção no Azure Databricks. Trabalhei na integração da API, no monitoramento e na passagem para a sustentação. Pelo painel, a equipe consegue investigar por que o sistema pediu uma nova foto."
+      }
+    },
     {
       "name": "Parts Number",
       "group": "edenred",
@@ -22,14 +34,6 @@
       "summary": {
         "en": "Visual validation of automotive parts against submitted photographs.",
         "pt-BR": "Validação visual de peças automotivas a partir das fotografias enviadas."
-      }
-    },
-    {
-      "name": "Smart Odometer",
-      "group": "edenred",
-      "summary": {
-        "en": "Computer vision for extracting vehicle mileage from dashboard photos.",
-        "pt-BR": "Visão computacional para extrair a quilometragem de fotos do painel."
       }
     },
     {
@@ -85,6 +89,14 @@
         "en": "Interactive 3D mat and Jiu-Jitsu video analysis with positions, a timeline and support for reviewing scoring.",
         "pt-BR": "Tatame 3D interativo e análise de vídeos de Jiu-Jitsu com posições, linha do tempo e apoio à revisão de pontuação."
       }
+    },
+    {
+      "name": "Codex + VS Code Remote Tunnels",
+      "group": "tools",
+      "summary": {
+        "en": "I built a VS Code extension that runs PowerShell tasks in parallel on a connected computer and returns the results to the chat. The project includes reusable workflows for Databricks and Azure DevOps.",
+        "pt-BR": "Criei uma extensão do VS Code pra rodar tarefas em paralelo no PowerShell de outro computador e receber os resultados no chat. Também organizei rotinas de Databricks e Azure DevOps em skills reutilizáveis."
+      }
     }
   ],
   "locales": {
@@ -100,21 +112,23 @@
       ],
       "hero_footer": "COMPUTER VISION / APPLIED AI SYSTEMS",
       "navigation": [
-        "Highlights",
+        "Activity",
+        "SnapSupply",
         "Portfolio",
         "Engineering",
         "Technology",
         "Connect"
       ],
       "nav_anchors": [
-        "highlights",
+        "github--codex",
+        "snapsupply-in-the-field",
         "portfolio",
         "engineering",
         "technology",
         "connect"
       ],
-      "intro": "I work in **Data & AI at Edenred**, with technical leadership responsibilities in applied AI, and **own LensPart**. My specialty connects images, visual representations and applications that support operational decisions.",
-      "intro2": "At **TK Elevator**, I developed **SnapSupply from concept to deployment**. My earlier experience in industrial maintenance, production and automation connects AI engineering with the conditions systems face in the field.",
+      "intro": "I work in **Data & AI at Edenred**. I build systems that read a dashboard, check a part or find a match in a catalog. My work includes integrating models with applications, tracking failures in production and understanding what each request costs.",
+      "intro2": "I built **[SnapSupply](docs/projects/snapsupply.md)** at TK Elevator, from the first prototype to rollout. Today I also develop **[LensPart](docs/projects/lenspart.md)**, my own product for finding industrial parts from photos.",
       "focus_title": "Focus",
       "areas": [
         {
@@ -143,7 +157,7 @@
         "PowerShell"
       ],
       "notes_title": "Engineering",
-      "notes_intro": "Independent artifacts for inspecting the engineering approach. The runnable demo uses synthetic data; the notes are engineering references.",
+      "notes_intro": "I use these examples to decide when a model can answer automatically and when a person should review the result.",
       "notes": [
         {
           "icon": "evaluation",
@@ -192,7 +206,7 @@
       "background_title": "Background",
       "background": "I started building for the web before specializing in AI. My background spans industrial maintenance, solar energy projects, production and automation, followed by postgraduate training in **Data Science & AI (2025)**. Today I bring those operational and software perspectives to enterprise AI delivery.",
       "closing": "I am interested in the practical questions that make AI useful: what should the system decide, how do we know it works, and how does it fit into the operation?",
-      "footer": "Computer vision · Clear evidence · Engineering delivery",
+      "footer": "Ruham Pires · Guaíba, RS · Brazil",
       "contact_title": "Connect",
       "projects_title": "Portfolio",
       "stack_icons": [
@@ -203,7 +217,7 @@
         "branch",
         "delivery"
       ],
-      "stack_context": "HTML5 and CSS3 support the interface layer. Bash and PowerShell appear in automation and deployment scripts.",
+      "stack_context": "I use Python and SQL on Azure Databricks, track deployments with Azure DevOps and build web interfaces with React and TypeScript.",
       "technology_title": "Technology",
       "category_label": "Area",
       "technology_label": "Technologies",
@@ -226,15 +240,14 @@
         ],
         [
           "Cloud & platform",
-          "Azure OpenAI · Azure Blob Storage · Databricks"
+          "Azure Databricks · Azure OpenAI · Azure Blob Storage"
         ],
         [
           "Delivery & version control",
-          "Docker · Git · GitHub Actions · Azure DevOps"
+          "Azure DevOps · Git · GitHub Actions · Docker"
         ]
       ],
-      "signature": "Visual recognition · Similarity search · Operational AI",
-      "highlights_title": "Highlights",
+      "highlights_title": "SnapSupply in the field",
       "proof_headers": [
         "Catalog scale",
         "Operational reach",
@@ -245,32 +258,18 @@
         "**12 sites · 3 continents**",
         "**5 languages**"
       ],
-      "proof_note": "SnapSupply scope previously reported in this public profile. [Context, contribution and evidence boundaries →](docs/projects/snapsupply.md)",
-      "spotlight_headers": [
-        "Selected work",
-        "What to examine"
-      ],
-      "spotlights": [
-        [
-          "[SnapSupply](docs/projects/snapsupply.md)",
-          "From field image to catalog retrieval; end-to-end development and industrial deployment."
-        ],
-        [
-          "[LensPart](docs/projects/lenspart.md)",
-          "An owned visual-search product connecting catalog quality with control over deployment and data."
-        ],
-        [
-          "[Evaluation lab](examples/evaluation-lab/README.md)",
-          "Runnable Python evaluator: quality, coverage and human review, with tests and synthetic inputs."
-        ]
-      ],
+      "proof_note": "[How SnapSupply matches field photos to industrial parts →](docs/projects/snapsupply.md)",
       "portfolio_headers": [
         "Project",
         "Application"
       ],
       "review_link": "[Computer vision technical review guide →](docs/computer-vision-review.md)",
       "more_tech": "Expand frameworks, data and infrastructure",
-      "contact_pitch": "For conversations about computer vision, visual search and applied AI engineering:"
+      "contact_pitch": "I’m always interested in how teams evaluate vision models and put them to work in the field.",
+      "activity_title": "GitHub + Codex",
+      "activity_detail": "How I counted active days",
+      "activity_note": "I counted each date once, even when I used both tools. Green shows GitHub contributions and blue shows Codex token usage. Each color follows its own scale. GitHub covers all of 2026. The Codex calendar starts on January 4. This snapshot was taken on December 31, 2026.",
+      "activity_metrics": "The Codex profile showed **39.6B tokens** in total, a peak of **2.4B**, a longest task of **14 h 16 min** and a **75-day** record streak. The streak on December 31 was **19 days**."
     },
     "pt-BR": {
       "position": "Engenheiro de Visão Computacional e IA Multimodal",
@@ -284,21 +283,23 @@
       ],
       "hero_footer": "VISÃO COMPUTACIONAL / SISTEMAS DE IA",
       "navigation": [
-        "Destaques",
+        "Atividade",
+        "SnapSupply",
         "Portfólio",
         "Engenharia",
         "Tecnologias",
         "Contato"
       ],
       "nav_anchors": [
-        "destaques",
+        "github--codex",
+        "snapsupply-em-operação",
         "portfólio",
         "engenharia",
         "tecnologias",
         "contato"
       ],
-      "intro": "Atuo em **Data & AI na Edenred**, com responsabilidades de liderança técnica em IA aplicada, e sou **proprietário da LensPart**. Minha especialidade conecta imagens, representações visuais e aplicações que apoiam decisões operacionais.",
-      "intro2": "Na **TK Elevator**, desenvolvi o **SnapSupply da concepção à implantação**. Minha experiência anterior em manutenção industrial, produção e automação me ajuda a conectar a engenharia de IA às condições reais de uso.",
+      "intro": "Trabalho com **Dados e IA na Edenred**. Uso visão computacional pra ler a quilometragem de um veículo, conferir uma peça ou encontrar um item no catálogo. Também cuido da integração com os aplicativos, investigo falhas em produção e acompanho o custo de cada operação.",
+      "intro2": "Na TK Elevator, desenvolvi o **[SnapSupply](docs/projects/snapsupply.md)** do primeiro protótipo até a implantação. Hoje também desenvolvo o **[LensPart](docs/projects/lenspart.md)**, meu produto de busca de peças industriais por foto.",
       "focus_title": "Foco",
       "areas": [
         {
@@ -327,7 +328,7 @@
         "PowerShell"
       ],
       "notes_title": "Engenharia",
-      "notes_intro": "Materiais independentes para inspecionar a abordagem técnica. A demo usa dados sintéticos; as notas são referências de engenharia.",
+      "notes_intro": "Uso estes exemplos pra avaliar quando um modelo pode responder sozinho e quando vale pedir a revisão de uma pessoa.",
       "notes": [
         {
           "icon": "evaluation",
@@ -376,7 +377,7 @@
       "background_title": "Trajetória",
       "background": "Comecei desenvolvendo para a web antes de me especializar em IA. Minha trajetória passa por manutenção industrial, projetos de energia solar, produção e automação, seguida pela pós-graduação em **Data Science & IA (2025)**. Hoje conecto essa experiência operacional e de software à entrega de IA corporativa.",
       "closing": "Meu interesse está nas perguntas práticas que tornam a IA útil: o que o sistema precisa decidir, como sabemos que funciona e como ele se encaixa na operação?",
-      "footer": "Visão computacional · Evidências claras · Entrega técnica",
+      "footer": "Ruham Pires · Guaíba, RS · Brasil",
       "contact_title": "Contato",
       "projects_title": "Portfólio",
       "stack_icons": [
@@ -387,14 +388,14 @@
         "branch",
         "delivery"
       ],
-      "stack_context": "HTML5 e CSS3 complementam o desenvolvimento das interfaces. Bash e PowerShell aparecem em scripts de automação e implantação.",
+      "stack_context": "Uso Python e SQL no Azure Databricks, acompanho as publicações pelo Azure DevOps e crio interfaces com React e TypeScript.",
       "technology_title": "Tecnologias",
       "category_label": "Área",
       "technology_label": "Tecnologias",
       "technology_groups": [
         [
           "IA e visão computacional",
-          "PyTorch · OpenCLIP · DINOv2 · Multimodal models"
+          "PyTorch · OpenCLIP · DINOv2 · Modelos multimodais"
         ],
         [
           "APIs e backend",
@@ -410,15 +411,14 @@
         ],
         [
           "Cloud e plataforma",
-          "Azure OpenAI · Azure Blob Storage · Databricks"
+          "Azure Databricks · Azure OpenAI · Azure Blob Storage"
         ],
         [
           "Entrega e versionamento",
-          "Docker · Git · GitHub Actions · Azure DevOps"
+          "Azure DevOps · Git · GitHub Actions · Docker"
         ]
       ],
-      "signature": "Reconhecimento visual · Busca por similaridade · IA aplicada à operação",
-      "highlights_title": "Destaques",
+      "highlights_title": "SnapSupply em operação",
       "proof_headers": [
         "Escala do catálogo",
         "Alcance operacional",
@@ -429,32 +429,18 @@
         "**12 unidades · 3 continentes**",
         "**5 idiomas**"
       ],
-      "proof_note": "Escopo do SnapSupply registrado anteriormente no perfil público. [Contexto, contribuição e limites da evidência →](docs/projects/snapsupply.md)",
-      "spotlight_headers": [
-        "Trabalho em destaque",
-        "O que examinar"
-      ],
-      "spotlights": [
-        [
-          "[SnapSupply](docs/projects/snapsupply.md)",
-          "Da imagem de campo à busca no catálogo; desenvolvimento de ponta a ponta e implantação industrial."
-        ],
-        [
-          "[LensPart](docs/projects/lenspart.md)",
-          "Produto próprio de busca visual, qualidade de catálogo e implantação com controle dos dados."
-        ],
-        [
-          "[Evaluation lab](examples/evaluation-lab/README.md)",
-          "Avaliador Python executável: qualidade, cobertura e revisão humana, com testes e dados sintéticos."
-        ]
-      ],
+      "proof_note": "[Como o SnapSupply encontra peças industriais a partir de uma foto →](docs/projects/snapsupply.md)",
       "portfolio_headers": [
         "Projeto",
         "Aplicação"
       ],
       "review_link": "[Guia de revisão técnica de visão computacional →](docs/computer-vision-review.md)",
       "more_tech": "Expandir frameworks, dados e infraestrutura",
-      "contact_pitch": "Para conversar sobre visão computacional, busca visual e engenharia de IA aplicada:"
+      "contact_pitch": "Gosto de trocar experiências sobre visão computacional, busca de peças e os desafios de colocar IA em produção.",
+      "activity_title": "GitHub + Codex",
+      "activity_detail": "Como contei os dias de atividade",
+      "activity_note": "Contei cada data uma vez, mesmo quando usei as duas ferramentas. Verde indica contribuições no GitHub e azul indica uso de tokens no Codex. Cada cor segue a escala da própria ferramenta. O GitHub cobre 2026 inteiro e o calendário do Codex começa em 4 de janeiro. Registrei os dados em 31 de dezembro de 2026.",
+      "activity_metrics": "Na data do levantamento, o perfil do Codex registrava **39,6 bilhões de tokens** no total, pico de **2,4 bilhões**, tarefa mais longa de **14 h 16 min** e sequência máxima de **75 dias**. Em 31 de dezembro, a sequência em andamento era de **19 dias**."
     }
   },
   "project_groups": {
@@ -469,6 +455,10 @@
     "lens": {
       "en": "Lens · Independent products & demos",
       "pt-BR": "Lens · Produtos próprios e demos"
+    },
+    "tools": {
+      "en": "Developer tools",
+      "pt-BR": "Ferramentas de desenvolvimento"
     }
   }
 }

@@ -10,40 +10,49 @@
 
 **Computer Vision & Multimodal AI Engineer**
 
-Visual recognition · Similarity search · Operational AI
+[ruhampires.com](https://ruhampires.com) · [LinkedIn](https://www.linkedin.com/in/ruhampires) &nbsp; / &nbsp; English · [Português](README.pt-BR.md)
 
-English · [Português](README.pt-BR.md)
+I work in **Data & AI at Edenred**. I build systems that read a dashboard, check a part or find a match in a catalog. My work includes integrating models with applications, tracking failures in production and understanding what each request costs.
 
-<p><a href="#highlights">Highlights</a> &nbsp; / &nbsp; <a href="#portfolio">Portfolio</a> &nbsp; / &nbsp; <a href="#engineering">Engineering</a> &nbsp; / &nbsp; <a href="#technology">Technology</a> &nbsp; / &nbsp; <a href="#connect">Connect</a></p>
+I built **[SnapSupply](docs/projects/snapsupply.md)** at TK Elevator, from the first prototype to rollout. Today I also develop **[LensPart](docs/projects/lenspart.md)**, my own product for finding industrial parts from photos.
 
-I work in **Data & AI at Edenred**, with technical leadership responsibilities in applied AI, and **own LensPart**. My specialty connects images, visual representations and applications that support operational decisions.
+<p><a href="#github--codex">Activity</a> &nbsp; / &nbsp; <a href="#snapsupply-in-the-field">SnapSupply</a> &nbsp; / &nbsp; <a href="#portfolio">Portfolio</a> &nbsp; / &nbsp; <a href="#engineering">Engineering</a> &nbsp; / &nbsp; <a href="#technology">Technology</a> &nbsp; / &nbsp; <a href="#connect">Connect</a></p>
 
-At **TK Elevator**, I developed **SnapSupply from concept to deployment**. My earlier experience in industrial maintenance, production and automation connects AI engineering with the conditions systems face in the field.
+## GitHub + Codex
 
-## Highlights
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-en-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity-en-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-en-dark.svg">
+  <img src="assets/activity-en-light.svg" alt="2026 · 217 active days. GitHub contributions on 107 days, Codex usage on 116 days, including 6 days with both." width="1040">
+</picture>
+
+<details>
+<summary>How I counted active days</summary>
+
+I counted each date once, even when I used both tools. Green shows GitHub contributions and blue shows Codex token usage. Each color follows its own scale. GitHub covers all of 2026. The Codex calendar starts on January 4. This snapshot was taken on December 31, 2026.
+
+The Codex profile showed **39.6B tokens** in total, a peak of **2.4B**, a longest task of **14 h 16 min** and a **75-day** record streak. The streak on December 31 was **19 days**.
+
+</details>
+
+## SnapSupply in the field
 
 | Catalog scale | Operational reach | Multilingual delivery |
 | --- | --- | --- |
 | **228,844 SAP SKUs** | **12 sites · 3 continents** | **5 languages** |
 
-SnapSupply scope previously reported in this public profile. [Context, contribution and evidence boundaries →](docs/projects/snapsupply.md)
-
-| Selected work | What to examine |
-| --- | --- |
-| [SnapSupply](docs/projects/snapsupply.md) | From field image to catalog retrieval; end-to-end development and industrial deployment. |
-| [LensPart](docs/projects/lenspart.md) | An owned visual-search product connecting catalog quality with control over deployment and data. |
-| [Evaluation lab](examples/evaluation-lab/README.md) | Runnable Python evaluator: quality, coverage and human review, with tests and synthetic inputs. |
+[How SnapSupply matches field photos to industrial parts →](docs/projects/snapsupply.md)
 
 ## Portfolio
-
 
 ### Edenred · Data & AI
 
 | Project | Application |
 | --- | --- |
+| **Smart Odometer** | I brought the mileage reader into production on Azure Databricks. I worked on API integration, monitoring and the handover to support. The dashboard lets the team investigate why a new photo was requested. |
 | **Parts Number** | AI-assisted extraction and standardization of automotive part numbers. |
 | **Parts Recognition** | Visual validation of automotive parts against submitted photographs. |
-| **Smart Odometer** | Computer vision for extracting vehicle mileage from dashboard photos. |
 
 ### TK Elevator · Industrial applications
 
@@ -61,9 +70,15 @@ SnapSupply scope previously reported in this public profile. [Context, contribut
 | **[Lens Indústria · Industrial Safety](https://lens-industria.ruhampires.chatgpt.site)** | Interactive 3D factory demonstration exploring computer vision and PPE identification for industrial safety. |
 | **[Lens JiuJitsu · Sports Video Analysis](https://lens-jiujitsu.ruhampires.chatgpt.site)** | Interactive 3D mat and Jiu-Jitsu video analysis with positions, a timeline and support for reviewing scoring. |
 
+### Developer tools
+
+| Project | Application |
+| --- | --- |
+| **Codex + VS Code Remote Tunnels** | I built a VS Code extension that runs PowerShell tasks in parallel on a connected computer and returns the results to the chat. The project includes reusable workflows for Databricks and Azure DevOps. |
+
 ## Engineering
 
-Independent artifacts for inspecting the engineering approach. The runnable demo uses synthetic data; the notes are engineering references.
+I use these examples to decide when a model can answer automatically and when a person should review the result.
 
 [Computer vision technical review guide →](docs/computer-vision-review.md)
 
@@ -102,7 +117,7 @@ A practical outline for acceptance criteria, environment promotion, application 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-en-5-dark.svg"><img src="assets/badge-en-5-light.svg" height="36" alt="PowerShell"></picture>
 </p>
 
-HTML5 and CSS3 support the interface layer. Bash and PowerShell appear in automation and deployment scripts.
+I use Python and SQL on Azure Databricks, track deployments with Azure DevOps and build web interfaces with React and TypeScript.
 
 <details>
 <summary>Expand frameworks, data and infrastructure</summary>
@@ -113,8 +128,8 @@ HTML5 and CSS3 support the interface layer. Bash and PowerShell appear in automa
 | APIs & backend | FastAPI · Flask |
 | Frontend | React · HTML5 · CSS3 · Tailwind CSS · PWA |
 | Data & search | FAISS · Azure AI Search · PostgreSQL · SQLite · Cosmos DB |
-| Cloud & platform | Azure OpenAI · Azure Blob Storage · Databricks |
-| Delivery & version control | Docker · Git · GitHub Actions · Azure DevOps |
+| Cloud & platform | Azure Databricks · Azure OpenAI · Azure Blob Storage |
+| Delivery & version control | Azure DevOps · Git · GitHub Actions · Docker |
 
 </details>
 
@@ -124,10 +139,10 @@ I started building for the web before specializing in AI. My background spans in
 
 ## Connect
 
-For conversations about computer vision, visual search and applied AI engineering:
+I’m always interested in how teams evaluate vision models and put them to work in the field.
 
-[LinkedIn](https://linkedin.com/in/ruhampires)
+[ruhampires.com](https://ruhampires.com) · [LinkedIn](https://www.linkedin.com/in/ruhampires)
 
 ---
 
-<sub>Computer vision · Clear evidence · Engineering delivery</sub>
+<sub>Ruham Pires · Guaíba, RS · Brazil</sub>
