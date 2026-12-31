@@ -267,7 +267,8 @@
       "more_tech": "Expand frameworks, data and infrastructure",
       "contact_pitch": "I’m always interested in how teams evaluate vision models and put them to work in the field.",
       "activity_title": "GitHub + Codex",
-      "activity_note": "My personal summary across GitHub and Codex accounts. Each square represents one day in 2026, grouped by activity."
+      "activity_note": "I combined activity across my accounts. The calendar shows the 217 days with dated records. The annual total includes 126 additional days from my other accounts.",
+      "activity_detail": "View the breakdown of all 343 active days"
     },
     "pt-BR": {
       "position": "Engenheiro de Visão Computacional e IA Multimodal",
@@ -436,7 +437,8 @@
       "more_tech": "Expandir frameworks, dados e infraestrutura",
       "contact_pitch": "Gosto de trocar experiências sobre visão computacional, busca de peças e os desafios de colocar IA em produção.",
       "activity_title": "GitHub + Codex",
-      "activity_note": "Reuni aqui os dados das minhas contas do GitHub e do Codex. Cada quadrado representa um dia de 2026. Agrupei os dias por tipo de atividade."
+      "activity_note": "O calendário mostra os 217 dias com registro por data. No total anual, incluí mais 126 dias das minhas outras contas.",
+      "activity_detail": "Ver a distribuição dos 343 dias ativos"
     }
   },
   "project_groups": {

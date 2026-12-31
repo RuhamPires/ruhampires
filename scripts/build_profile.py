@@ -13,6 +13,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 import activity
+import calendar_view
 
 ROOT = Path(__file__).resolve().parents[1]
 THEMES = {
@@ -115,7 +116,7 @@ def picture(locale, alt):
 </picture>'''
 
 
-def markdown(data, locale, summary):
+def markdown(data, locale, summary, dates):
     c = data['locales'][locale]
     other = 'README.pt-BR.md' if locale == 'en' else 'README.md'
     language = f'English · [Português]({other})' if locale == 'en' else f'[English]({other}) · Português'
@@ -125,8 +126,10 @@ def markdown(data, locale, summary):
            picture(locale, ' '.join(c['hero'])), '', f'# {data["name"]}', '',
            f'**{c["position"]}**', '', f'{contacts} &nbsp; / &nbsp; {language}', '',
            c['intro'], '', c['intro2'], '', f'<p>{nav}</p>', '',
-           f'## {c["activity_title"]}', '', activity.picture(locale, summary), '',
-           c['activity_note'], '']
+           f'## {c["activity_title"]}', '', calendar_view.picture(locale, summary, dates), '',
+           c['activity_note'], '', '<details>',
+           f'<summary>{esc(c["activity_detail"])}</summary>', '',
+           activity.picture(locale, summary), '', '</details>', '']
     out += [f'## {c["highlights_title"]}','','| '+' | '.join(c['proof_headers'])+' |','| --- | --- | --- |','| '+' | '.join(c['proof_values'])+' |','',c['proof_note'],'']
     out += [f'## {c["projects_title"]}']
     current_group = None
@@ -182,13 +185,17 @@ def validate(data):
 def outputs(data):
     result = {}
     summary = activity.read_summary()
+    dates = calendar_view.read_levels()
     for locale, copy in data['locales'].items():
         filename = 'README.md' if locale == 'en' else 'README.pt-BR.md'
-        result[filename] = markdown(data, locale, summary)
+        result[filename] = markdown(data, locale, summary, dates)
         for theme in THEMES:
             for mobile in (True, False):
                 suffix = '-mobile' if mobile else ''
-                result[f'assets/activity-{locale}-{theme}{suffix}.svg'] = activity.draw(summary, locale, theme, mobile)
+                result[f'assets/activity-{locale}-{theme}{suffix}.svg'] = calendar_view.draw(
+                    dates, summary, locale, theme, mobile)
+                result[f'assets/summary-{locale}-{theme}{suffix}.svg'] = activity.draw(
+                    summary, locale, theme, mobile)
             result[f'assets/hero-{locale}-{theme}.svg'] = hero(locale, copy, theme)
             result[f'assets/hero-{locale}-{theme}-mobile.svg'] = hero(locale, copy, theme, True)
             for i, label in enumerate(copy['stack']):

@@ -101,7 +101,7 @@ def draw(stats, locale, theme, mobile):
 
 
 def picture(locale, stats):
-    base = 'assets/activity-' + locale
+    base = 'assets/summary-' + locale
     alt = html.escape(description(locale, stats))
     return f'''<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{base}-dark-mobile.svg">

@@ -24,10 +24,22 @@ I built **[SnapSupply](docs/projects/snapsupply.md)** at TK Elevator, from the f
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-en-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-en-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-en-dark.svg">
-  <img src="assets/activity-en-light.svg" alt="2026 · Personal totals across my accounts. 343 active days, a 139-day longest streak and 158.4B Codex tokens." width="1040">
+  <img src="assets/activity-en-light.svg" alt="2026 · Personal totals across my accounts. 343 active days, a 139-day longest streak and 158.4B Codex tokens. The calendar covers 217 active days with known dates." width="1040">
 </picture>
 
-My personal summary across GitHub and Codex accounts. Each square represents one day in 2026, grouped by activity.
+I combined activity across my accounts. The calendar shows the 217 days with dated records. The annual total includes 126 additional days from my other accounts.
+
+<details>
+<summary>View the breakdown of all 343 active days</summary>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/summary-en-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/summary-en-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/summary-en-dark.svg">
+  <img src="assets/summary-en-light.svg" alt="2026 · Personal totals across my accounts. 343 active days, a 139-day longest streak and 158.4B Codex tokens." width="1040">
+</picture>
+
+</details>
 
 ## SnapSupply in the field
 

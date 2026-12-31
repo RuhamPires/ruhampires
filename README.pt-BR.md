@@ -24,10 +24,22 @@ Na TK Elevator, desenvolvi o **[SnapSupply](docs/projects/snapsupply.md)** do pr
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-pt-BR-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-pt-BR-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-pt-BR-dark.svg">
-  <img src="assets/activity-pt-BR-light.svg" alt="2026 · Meu levantamento entre contas. 343 dias ativos, maior sequência de 139 dias e 158,4 bi de tokens no Codex." width="1040">
+  <img src="assets/activity-pt-BR-light.svg" alt="2026 · Meu levantamento entre contas. 343 dias ativos, maior sequência de 139 dias e 158,4 bi de tokens no Codex. O calendário cobre 217 dias ativos com data conhecida." width="1040">
 </picture>
 
-Reuni aqui os dados das minhas contas do GitHub e do Codex. Cada quadrado representa um dia de 2026. Agrupei os dias por tipo de atividade.
+O calendário mostra os 217 dias com registro por data. No total anual, incluí mais 126 dias das minhas outras contas.
+
+<details>
+<summary>Ver a distribuição dos 343 dias ativos</summary>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/summary-pt-BR-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/summary-pt-BR-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/summary-pt-BR-dark.svg">
+  <img src="assets/summary-pt-BR-light.svg" alt="2026 · Meu levantamento entre contas. 343 dias ativos, maior sequência de 139 dias e 158,4 bi de tokens no Codex." width="1040">
+</picture>
+
+</details>
 
 ## SnapSupply em operação
 

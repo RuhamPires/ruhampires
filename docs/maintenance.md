@@ -18,9 +18,9 @@ O gerador atualiza os dois READMEs e os SVGs. Arquivos de documentação e códi
 
 O arquivo [summary-2026.json](../data/summary-2026.json) guarda o levantamento pessoal do autor para suas contas do GitHub e do Codex. O painel mostra os dias ativos, a maior sequência e o total de tokens em bilhões. Esses números abrangem várias contas e foram informados pelo autor. A atualização é manual.
 
-O [gerador](../scripts/activity.py) desenha um quadrado por dia do ano. Ele agrupa os dias da maior sequência, os demais dias ativos e os dias sem atividade. As posições indicam quantidades. Para reproduzir um calendário por data, seria necessário reunir as séries diárias de todas as contas.
+A seção expansível usa o [gerador do resumo](../scripts/activity.py), que desenha um quadrado por dia do ano. Ele agrupa os dias da maior sequência, os demais dias ativos e os dias sem atividade. As posições indicam quantidades. Para reproduzir um calendário por data, seria necessário reunir as séries diárias de todas as contas.
 
-O arquivo [activity-2026.json](../data/activity-2026.json) preserva a captura parcial anterior, limitada às duas fontes disponíveis naquele momento. Os totais consolidados já abrangem essas fontes. Somar a captura anterior novamente duplicaria parte da atividade.
+O [calendário](../scripts/calendar_view.py) usa as intensidades diárias da captura parcial em [activity-2026.json](../data/activity-2026.json). Há 107 dias de GitHub e 116 dias de Codex. Seis datas aparecem nas duas fontes. O calendário cobre 217 dos 343 dias informados. Os 126 dias adicionais entram no total anual e ficam fora da distribuição por data até que haja registros diários. O cabeçalho apresenta o levantamento pessoal entre contas.
 
 Ao atualizar o painel, confira o ano e a unidade de cada indicador, edite os totais e rode a geração e os testes acima. Guarde capturas e históricos particulares fora do repositório público.
 
@@ -42,6 +42,6 @@ Confira o resultado da publicação em [Verify profile](https://github.com/Ruham
 
 ## Conferir a apresentação
 
-Confira o perfil no GitHub em inglês e português, nos temas claro e escuro. Em telas de até 600 pixels, o resumo usa uma grade mais estreita e exibe a legenda em três linhas.
+Confira o perfil no GitHub em inglês e português, nos temas claro e escuro. Em telas de até 600 pixels, o calendário se divide em semestres e o resumo usa uma grade mais estreita.
 
 [Voltar ao perfil](../README.pt-BR.md)
