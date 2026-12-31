@@ -24,17 +24,10 @@ I built **[SnapSupply](docs/projects/snapsupply.md)** at TK Elevator, from the f
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-en-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-en-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-en-dark.svg">
-  <img src="assets/activity-en-light.svg" alt="2026 · 217 active days. GitHub contributions on 107 days, Codex usage on 116 days, including 6 days with both." width="1040">
+  <img src="assets/activity-en-light.svg" alt="2026 · Personal totals across my accounts. 343 active days, a 139-day longest streak and 158.4B Codex tokens." width="1040">
 </picture>
 
-<details>
-<summary>How I counted active days</summary>
-
-I counted each date once, even when I used both tools. Green shows GitHub contributions and blue shows Codex token usage. Each color follows its own scale. GitHub covers all of 2026. The Codex calendar starts on January 4. This snapshot was taken on December 31, 2026.
-
-The Codex profile showed **39.6B tokens** in total, a peak of **2.4B**, a longest task of **14 h 16 min** and a **75-day** record streak. The streak on December 31 was **19 days**.
-
-</details>
+My personal summary across GitHub and Codex accounts. Each square represents one day in 2026, grouped by activity.
 
 ## SnapSupply in the field
 

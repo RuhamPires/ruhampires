@@ -24,17 +24,10 @@ Na TK Elevator, desenvolvi o **[SnapSupply](docs/projects/snapsupply.md)** do pr
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-pt-BR-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-pt-BR-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-pt-BR-dark.svg">
-  <img src="assets/activity-pt-BR-light.svg" alt="2026 · 217 dias ativos. Contribuições no GitHub em 107 dias, uso do Codex em 116 dias, com 6 dias em comum." width="1040">
+  <img src="assets/activity-pt-BR-light.svg" alt="2026 · Meu levantamento entre contas. 343 dias ativos, maior sequência de 139 dias e 158,4 bi de tokens no Codex." width="1040">
 </picture>
 
-<details>
-<summary>Como contei os dias de atividade</summary>
-
-Contei cada data uma vez, mesmo quando usei as duas ferramentas. Verde indica contribuições no GitHub e azul indica uso de tokens no Codex. Cada cor segue a escala da própria ferramenta. O GitHub cobre 2026 inteiro e o calendário do Codex começa em 4 de janeiro. Registrei os dados em 31 de dezembro de 2026.
-
-Na data do levantamento, o perfil do Codex registrava **39,6 bilhões de tokens** no total, pico de **2,4 bilhões**, tarefa mais longa de **14 h 16 min** e sequência máxima de **75 dias**. Em 31 de dezembro, a sequência em andamento era de **19 dias**.
-
-</details>
+Reuni aqui os dados das minhas contas do GitHub e do Codex. Cada quadrado representa um dia de 2026. Agrupei os dias por tipo de atividade.
 
 ## SnapSupply em operação
 

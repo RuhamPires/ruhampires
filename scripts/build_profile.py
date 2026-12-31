@@ -115,7 +115,7 @@ def picture(locale, alt):
 </picture>'''
 
 
-def markdown(data, locale, rows):
+def markdown(data, locale, summary):
     c = data['locales'][locale]
     other = 'README.pt-BR.md' if locale == 'en' else 'README.md'
     language = f'English · [Português]({other})' if locale == 'en' else f'[English]({other}) · Português'
@@ -125,9 +125,8 @@ def markdown(data, locale, rows):
            picture(locale, ' '.join(c['hero'])), '', f'# {data["name"]}', '',
            f'**{c["position"]}**', '', f'{contacts} &nbsp; / &nbsp; {language}', '',
            c['intro'], '', c['intro2'], '', f'<p>{nav}</p>', '',
-           f'## {c["activity_title"]}', '', activity.picture(locale, rows), '',
-           '<details>', f'<summary>{esc(c["activity_detail"])}</summary>', '',
-           c['activity_note'], '', c['activity_metrics'], '', '</details>', '']
+           f'## {c["activity_title"]}', '', activity.picture(locale, summary), '',
+           c['activity_note'], '']
     out += [f'## {c["highlights_title"]}','','| '+' | '.join(c['proof_headers'])+' |','| --- | --- | --- |','| '+' | '.join(c['proof_values'])+' |','',c['proof_note'],'']
     out += [f'## {c["projects_title"]}']
     current_group = None
@@ -182,14 +181,14 @@ def validate(data):
 
 def outputs(data):
     result = {}
-    rows = activity.read_levels()
+    summary = activity.read_summary()
     for locale, copy in data['locales'].items():
         filename = 'README.md' if locale == 'en' else 'README.pt-BR.md'
-        result[filename] = markdown(data, locale, rows)
+        result[filename] = markdown(data, locale, summary)
         for theme in THEMES:
             for mobile in (True, False):
                 suffix = '-mobile' if mobile else ''
-                result[f'assets/activity-{locale}-{theme}{suffix}.svg'] = activity.draw(rows, locale, theme, mobile)
+                result[f'assets/activity-{locale}-{theme}{suffix}.svg'] = activity.draw(summary, locale, theme, mobile)
             result[f'assets/hero-{locale}-{theme}.svg'] = hero(locale, copy, theme)
             result[f'assets/hero-{locale}-{theme}-mobile.svg'] = hero(locale, copy, theme, True)
             for i, label in enumerate(copy['stack']):

@@ -1,24 +1,23 @@
 #!/usr/bin/env python3
 """Check local asset/document links and SVG safety without network dependencies."""
 import re
-import itertools
+from collections import Counter
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from activity import read_levels, totals
+from activity import read_summary, description
 
 ROOT = Path(__file__).resolve().parents[1]
 errors = []
 checked = 0
-rows = read_levels()
-if totals(rows) != (217, 107, 116, 6):
-    errors.append('Check 2026 active-day count against both sources.')
-streaks = [sum(1 for _ in days) for active, days in
-           itertools.groupby(rows.values(), key=lambda x: bool(x[1])) if active]
-if not streaks or max(streaks) != 75 or streaks[-1] != 19 or not rows[max(rows)][1]:
-    errors.append('Check Codex streaks against the December 31 snapshot.')
+summary = read_summary()
+expected_counts = {
+    'streak': summary['longest_streak_days'],
+    'other': summary['active_days'] - summary['longest_streak_days'],
+    'inactive': summary['days'] - summary['active_days'],
+}
 for source in ROOT.rglob('*.md'):
     body = source.read_text(encoding='utf-8')
     links = re.findall(r'\]\(([^\s)]+)', body)
@@ -46,12 +45,16 @@ for path in (ROOT / 'assets').rglob('*.svg'):
         tree = ET.fromstring(path.read_text(encoding='utf-8'))
         if path.name.startswith('activity-'):
             cells = [elem for elem in tree.iter('{http://www.w3.org/2000/svg}rect')
-                     if elem.get('id', '').startswith('day-')]
+                     if elem.get('id', '').startswith('unit-')]
             ids = {elem.get('id') for elem in cells}
-            shared = {elem.get('id') for elem in cells if elem.get('fill') == 'url(#shared)'}
-            if (len(cells) != len(rows) or ids != {f'day-{day}' for day in rows}
-                    or shared != {f'day-{d}' for d, (a, b) in rows.items() if a and b}):
-                errors.append(f'{path.name}: missing or duplicate calendar cells')
+            counts = Counter(elem.get('class') for elem in cells)
+            positions = {(elem.get('x'), elem.get('y')) for elem in cells}
+            locale = 'en' if path.name.startswith('activity-en-') else 'pt-BR'
+            caption = tree.findtext('{http://www.w3.org/2000/svg}title')
+            if (ids != {f'unit-{i}' for i in range(1, summary['days'] + 1)}
+                    or counts != expected_counts or len(positions) != summary['days']
+                    or caption != description(locale, summary)):
+                errors.append(f'{path.name}: inconsistent annual summary')
         for element in tree.iter():
             if element.tag.rsplit('}',1)[-1] in ('script','foreignObject'):
                 errors.append(f'{path.name}: unsupported SVG element')
